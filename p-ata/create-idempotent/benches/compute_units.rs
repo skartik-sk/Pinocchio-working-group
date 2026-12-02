@@ -302,6 +302,6 @@ fn main() {
             &t22_idempotent_accounts,
         ))
         .must_pass(true)
-        .out_dir("./benches")
+        .out_dir("./benche")
         .execute();
 }
